@@ -1,0 +1,6 @@
+{
+  "name": "Vigilant.ai Spam Detector",
+  "description": "An interactive Machine Learning spam email detector featuring real-time Naive Bayes classifier calculations, a dynamic training dataset simulator, and forensic deep scans using Gemini 3.5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

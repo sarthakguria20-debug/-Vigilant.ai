@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base custom resets for Natural Tones */
+html, body {
+  font-family: var(--font-sans);
+  background-color: #F7F6F2; /* Warm Sand */
+  color: #2D2D2A; /* Charcoal */
+  height: 100%;
+  margin: 0;
+}
+
+/* Custom classes matching Natural Tones design */
+.font-serif-italic {
+  font-family: 'Georgia', 'Playfair Display', serif;
+  font-style: italic;
+}
+
+.font-serif-header {
+  font-family: 'Georgia', 'Playfair Display', serif;
+}
+
+/* Interactive custom scrollbars for Natural Tones */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F0EEE6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D3C9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8E8B7E;
+}
